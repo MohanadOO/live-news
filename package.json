@@ -11,15 +11,15 @@
   "dependencies": {
     "@tailwindcss/line-clamp": "^0.4.2",
     "encoding": "^0.1.13",
-    "graphql": "^16.6.0",
+    "graphql": "^16.12.0",
     "graphql-request": "^5.1.0",
-    "next": "13.0.6",
+    "next": "16.0.10",
     "next-themes": "^0.2.1",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-icons": "^4.7.1",
     "react-timeago": "^7.1.0",
-    "zod": "^3.18.0"
+    "zod": "^3.22.3"
   },
   "devDependencies": {
     "@types/node": "^18.0.0",
